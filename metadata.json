@@ -1,0 +1,7 @@
+{
+  "name": "Timesheet Hub",
+  "description": "تطبيق لإعادة هيكلة ومشاركة التيم شيت للموظفين من ملفات PDF مع استخراج تلقائي بالذكاء الاصطناعي ومشاركة مباشرة عبر واتساب",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

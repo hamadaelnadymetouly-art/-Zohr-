@@ -1,0 +1,145 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- 1. Black shadow for the Flame on top -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M100,12 C96,24 88,32 94,44 C96.5,44 100,38 100,38 C100,38 103,42 101,47 C98,53 90,47 90,40 C90,26 100,12 100,12 Z" />
+
+    <!-- 2. Colorful Flame on top -->
+    <path
+        android:pathData="M100,14 C97,25 90,32 95,43 C97,43 100,38 100,38 C100,38 102,41 101,45 C98.5,50 92,45 92,39 C92,27 100,14 100,14 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="100"
+                android:startY="14"
+                android:endX="100"
+                android:endY="50"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD32F2F" />
+                <item android:offset="0.6" android:color="#FFF44336" />
+                <item android:offset="1.0" android:color="#FFFF9800" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. The Golden Yellow 'P' Shape -->
+    <path
+        android:pathData="M81,42 H114 C123.4,42 131,48 131,56.5 C131,65 123.4,71 114,71 H97 V95 H81 V42 Z M97,54.5 V58.5 H114 C115.7,58.5 117,57.5 117,56.5 C117,55.5 115.7,54.5 114,54.5 H97 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="100"
+                android:startY="42"
+                android:endX="100"
+                android:endY="95"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFEB3B" />
+                <item android:offset="0.3" android:color="#FFFDD835" />
+                <item android:offset="1.0" android:color="#FFF57F17" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Fine inner cutout for 'P' (white background window) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M97,53 H114 C116.5,53 118,54.5 118,56.5 C118,58.5 116.5,60 114,60 H97 V53 Z" />
+
+    <!-- 4. Blue geometric 'A' shape (Left) -->
+    <path
+        android:pathData="M51,114 L75,76 L93,114 H82 L75,102 L68,114 Z M75,89 L70.5,96 H79.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="72"
+                android:startY="76"
+                android:endX="72"
+                android:endY="114"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1E88E5" />
+                <item android:offset="0.5" android:color="#FF0D47A1" />
+                <item android:offset="1.0" android:color="#FF0A1B5C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glossy highlighting stroke on 'A' to make it look exactly like the 3D logo -->
+    <path
+        android:strokeColor="#8042A5F5"
+        android:strokeWidth="1.5"
+        android:pathData="M51,114 L75,76 L93,114" />
+
+    <!-- 5. Blue geometric 'M' shape (Right) -->
+    <path
+        android:pathData="M99,114 V76 H109 L120,98 L131,76 H141 V114 H131 V90 L120,111 L109,90 V114 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="120"
+                android:startY="76"
+                android:endX="120"
+                android:endY="114"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1976D2" />
+                <item android:offset="0.5" android:color="#FF0D47A1" />
+                <item android:offset="1.0" android:color="#FF0A1B5C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glossy highlighting stroke on 'M' -->
+    <path
+        android:strokeColor="#8042A5F5"
+        android:strokeWidth="1.5"
+        android:pathData="M99,114 V76 H109 L120,98 L131,76 H141 V114" />
+
+    <!-- 6. Red Banner "PETROMAINT" at the bottom -->
+    <path
+        android:fillColor="#FFC62828"
+        android:pathData="M43,120 H149 A4,4 0 0 1 153,124 V134 A4,4 0 0 1 149,138 H43 A4,4 0 0 1 39,134 V124 A4,4 0 0 1 43,120 Z" />
+
+    <!-- Highly readable PETROMAINT white text inside the red banner -->
+    <!-- P -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,124 H49 C50,124 50.8,124.5 50.8,125.3 C50.8,126 50,126.5 49,126.5 H47.5 V133 H46 V124 Z M47.5,125.3 H49 C49.3,125.3 49.6,124.7 49.6,124.7 C49.6,124.4 49.3,124.1 49,124.1 H47.5 V125.3 Z" />
+    <!-- E -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,124 H58.5 V125.2 H55.5 V127 H58 V128.2 H55.5 V130.3 H58.5 V131.5 H54 V124 Z" />
+    <!-- T -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,124 H67 V125.3 H64.8 V131.5 H63.2 V125.3 H61 V124 Z" />
+    <!-- R -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,124 H73.5 C74.5,124 75.3,124.5 75.3,125.3 C75.3,126 74.5,126.5 73.5,126.5 H71.5 V131.5 H70 V124 Z M71.5,125.3 H73.5 C73.8,125.3 74,125.2 74,124.8 C74,124.4 73.8,124.1 73.5,124.1 H71.5 V125.3 Z M73,127.5 L76,131.5 H74.2 L71.5,127.5 Z" />
+    <!-- O -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81.5,124 C84,124 85,125.5 85,127.8 C85,130 84,131.5 81.5,131.5 C79,131.5 78,130 78,127.8 C78,125.5 79,124 81.5,124 Z M81.5,125.2 C80.3,125.2 79.5,126 79.5,127.8 C79.5,129.5 80.3,130.3 81.5,130.3 C82.7,130.3 83.5,129.5 83.5,127.8 C83.5,126 82.7,125.2 81.5,125.2 Z" />
+    <!-- M -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M88,124 H90.5 L93.5,129.2 L96.5,124 H99 V131.5 H97.5 V126.2 L94.2,131.5 H92.8 L89.5,126.2 V131.5 H88 V124 Z" />
+    <!-- A -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M103,124 H105.5 L108.5,131.5 H106.8 L106,129.5 H102.5 L101.7,131.5 H100 L103,124 Z M104.2,125.2 L103,128.3 H105.5 Z" />
+    <!-- I -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M112,124 H113.5 V131.5 H112 V124 Z" />
+    <!-- N -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M116.5,124 H118.5 L122.5,129.2 V124 H124 V131.5 H122 L118,126.2 V131.5 H116.5 V124 Z" />
+    <!-- T -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M127.5,124 H133.5 V125.3 H131.3 V131.5 H129.7 V125.3 H127.5 V124 Z" />
+
+</vector>
